@@ -1,0 +1,166 @@
+{
+  "repo": "global-wine-reviews-ratings-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "winemag-data-130k-v2.parquet",
+      "rows": 129975,
+      "bytes": 17223334,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "designation",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "province",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "region_1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "region_2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "taster_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "taster_twitter_handle",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "variety",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "winery",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column21",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column22",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column23",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column24",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "winemag-data_first150k.parquet",
+      "rows": 150927,
+      "bytes": 13470790,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "designation",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "province",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "region_1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "region_2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "variety",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "winery",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
