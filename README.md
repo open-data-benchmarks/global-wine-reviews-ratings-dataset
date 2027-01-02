@@ -1,3 +1,5 @@
+> **Upstream Provenance & License Notice**: Original author: **zackthoutt**; original source: https://www.kaggle.com/datasets/zynicide/wine-reviews; original license: **CC BY-NC-SA 4.0**. Processing by Open Data Benchmarks: converted source files into columnar ZSTD Parquet / UTF-8 CSV and added schema documentation. No ownership is claimed; the original upstream license governs all use and redistribution.
+
 # Global Wine Reviews, Tasting Notes & Pricing Dataset (130K+ Reviews)
 
 > 130,000+ wine reviews with countries, wineries, grape varieties, point scores, prices, and tasting notes — ZSTD Parquet.
